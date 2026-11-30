@@ -10,7 +10,7 @@
 locale                   : "en-US"
 # Set the public widget key issued for wangc0812.github.io after account verification.
 visitor_map:
-  key: ""
+  key: "Fk3OWAHRywyNgokWVdVEHeC7x5Tr1hCNPFMu2OwkdSk"
 site_theme               : "default" # the available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Cong Wang"
 title_separator          : "-"
