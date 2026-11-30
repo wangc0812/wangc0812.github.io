@@ -1,14 +1,9 @@
 {
-	"name": "OOjs UI icon academic-progressive",
+	"name": "Cong Wang",
 	"icons": [
 		{
-			"src": "/images/favicon-192x192.png",
+			"src": "/images/hkust-gz-icon-192.png",
 			"sizes": "192x192",
-			"type": "image/png"
-		},
-		{
-			"src": "/images/favicon-512x512.png",
-			"sizes": "512x512",
 			"type": "image/png"
 		}
 	]

@@ -8,6 +8,9 @@
 
 # Basic Site Settings
 locale                   : "en-US"
+# Set the public widget key issued for wangc0812.github.io after account verification.
+visitor_map:
+  key: ""
 site_theme               : "default" # the available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Cong Wang"
 title_separator          : "-"
@@ -23,7 +26,7 @@ repository               : "wangc0812/wangc0812.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "cong-wang-iccd2026.jpg"
+  avatar           : "cong-wang-portrait.jpg"
   name             : "Cong Wang"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. Candidate | EDA & AI Hardware"

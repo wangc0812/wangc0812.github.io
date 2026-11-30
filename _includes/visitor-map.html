@@ -1,0 +1,8 @@
+{% if site.visitor_map.key and site.visitor_map.key != "" %}
+<section class="visitor-map" aria-label="Visitor map">
+  <h3>Visitors</h3>
+  <script id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d={{ site.visitor_map.key | url_encode }}&amp;cl=ffffff&amp;w=a" async></script>
+  <noscript><img src="https://mapmyvisitors.com/map.png?d={{ site.visitor_map.key | url_encode }}" width="220" height="147" alt="World map of visitor locations"></noscript>
+  <small>Visitor map by MapMyVisitors</small>
+</section>
+{% endif %}
