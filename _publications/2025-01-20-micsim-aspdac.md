@@ -1,6 +1,9 @@
 ---
 title: "MICSim: A Modular Simulator for Mixed-signal Compute-in-Memory based AI Accelerator"
 collection: publications
+doi: "10.1145/3658617.3697630"
+arxivurl: "https://arxiv.org/abs/2409.14838"
+codeurl: "https://github.com/MICSim-official/MICSim_V1.0"
 cover: /images/papers/micsim.png
 category: conferences
 permalink: /publication/2025-01-20-micsim-aspdac

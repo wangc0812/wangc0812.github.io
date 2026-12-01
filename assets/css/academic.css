@@ -37,6 +37,18 @@ main ol > li { margin-bottom:18px; }
 .archive__item-title { font-size:18px; border:0; margin:24px 0 8px; padding:0; }
 .archive__item p { margin-bottom:8px; }
 .archive__item-excerpt { color:var(--muted); }
+.publication-entry { margin:24px 0; }
+main .publication-title { font-size:16px; font-weight:700; margin:0 0 4px; line-height:1.5; }
+main .publication-entry p { margin:0 0 3px; }
+.publication-award { color:#d2042d; }
+.publication-links { display:flex; flex-wrap:wrap; gap:4px 12px; align-items:baseline; margin-top:5px; font-size:14px; }
+.publication-bibtex { display:inline; }
+.publication-bibtex[open] { flex-basis:100%; min-width:0; }
+.publication-bibtex summary { cursor:pointer; color:var(--link); list-style:none; }
+.publication-bibtex summary::-webkit-details-marker { display:none; }
+.publication-bibtex summary::before { content:"["; }
+.publication-bibtex summary::after { content:"]"; }
+.publication-bibtex pre { padding:14px; background:#f6f7f8; border:1px solid var(--line); white-space:pre-wrap; overflow-wrap:anywhere; font-size:12px; }
 hr { border:0; border-top:1px solid var(--line); }
 .archive > h2 + hr { display:none; }
 .btn { display:inline-block; padding:6px 12px; border:1px solid var(--line); border-radius:3px; }

@@ -29,11 +29,9 @@ My research lies at the intersection of **electronic design automation (EDA)**, 
 {% assign priority_publications = selected_publications | where_exp: "post", "post.priority" | sort: "priority" %}
 {% assign other_publications = selected_publications | where_exp: "post", "post.priority == nil" | sort: "date" | reverse %}
 {% assign papers = priority_publications | concat: other_publications %}
-<ol>
 {% for post in papers %}
-  <li>{{ post.citation }}</li>
+  {% include publication-entry.html pub=post %}
 {% endfor %}
-</ol>
 
 ## Honors and Awards
 

@@ -1,6 +1,8 @@
 ---
 title: "MICSim: A Modular Pre-Circuit Simulator for Mixed-Signal Compute-in-Memory Accelerators in CNNs and Transformers"
 collection: publications
+doi: "10.1016/j.vlsi.2025.102543"
+codeurl: "https://github.com/MICSim-official/MICSim_V1.0"
 cover: /images/papers/micsim.png
 category: manuscripts
 permalink: /publication/2025-02-01-micsim-integration
