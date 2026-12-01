@@ -1,6 +1,5 @@
 {% assign pub = include.pub %}
 {% assign author_text = pub.citation | split: ' "' | first | strip_html | remove: '*' | remove: '.' | strip %}
-{% assign bib_authors = author_text | replace: ', and ', ', ' | replace: ', ', ' and ' %}
 {% assign year = pub.date | date: '%Y' %}
 <article class="publication-entry" id="paper-{{ pub.slug }}">
   <h3 class="publication-title">{{ pub.title }}</h3>
@@ -11,16 +10,11 @@
     {% if pub.arxivurl %}<a href="{{ pub.arxivurl }}">[arXiv]</a>{% endif %}
     {% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}">[Link]</a>{% elsif pub.linkurl %}<a href="{{ pub.linkurl }}">[Link]</a>{% else %}<a href="{{ pub.url | relative_url }}">[Details]</a>{% endif %}
     {% if pub.codeurl %}<a href="{{ pub.codeurl }}">[Code]</a>{% endif %}
+    {% if pub.scholar_bibtex %}
     <details class="publication-bibtex">
       <summary>BibTeX</summary>
-      <pre><code>@{% if pub.category == 'manuscripts' %}article{% else %}inproceedings{% endif %}{cw-{{ pub.slug }},
-  title = &#123;&#123;{{ pub.title | escape }}&#125;&#125;,
-  author = &#123;{{ bib_authors | escape }}&#125;,
-  {% if pub.category == 'manuscripts' %}journal{% else %}booktitle{% endif %} = &#123;{{ pub.venue | escape }}&#125;,
-{% if pub.doi %}  doi = &#123;{{ pub.doi }}&#125;,
-{% endif %}{% if pub.status == 'accepted' %}  note = {Accepted for publication},
-{% endif %}  year = &#123;{{ year }}&#125;
-}</code></pre>
+      <pre><code>{{ pub.scholar_bibtex | escape }}</code></pre>
     </details>
+    {% endif %}
   </div>
 </article>

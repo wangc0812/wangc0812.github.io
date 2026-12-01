@@ -40,7 +40,7 @@ main ol > li { margin-bottom:18px; }
 .publication-entry { margin:24px 0; }
 main .publication-title { font-size:16px; font-weight:700; margin:0 0 4px; line-height:1.5; }
 main .publication-entry p { margin:0 0 3px; }
-.publication-award { color:#d2042d; }
+.publication-entry .publication-award, .publication-entry .publication-award strong { color:#d2042d; font-weight:700; }
 .publication-links { display:flex; flex-wrap:wrap; gap:4px 12px; align-items:baseline; margin-top:5px; font-size:14px; }
 .publication-bibtex { display:inline; }
 .publication-bibtex[open] { flex-basis:100%; min-width:0; }

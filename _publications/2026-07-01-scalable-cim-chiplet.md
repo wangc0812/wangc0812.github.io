@@ -1,6 +1,7 @@
 ---
 title: "A Scalable Cluster-based Heterogeneous CIM Chiplet Architecture for Vision Transformers"
 collection: publications
+doi: "10.1109/TC.2026.3757909"
 category: manuscripts
 priority: 1
 permalink: /publication/2026-scalable-cim-chiplet
