@@ -2,7 +2,7 @@
 {% assign author_text = pub.citation | split: ' "' | first | strip_html | remove: '*' | remove: '.' | strip %}
 {% assign year = pub.date | date: '%Y' %}
 <article class="publication-entry" id="paper-{{ pub.slug }}">
-  <h3 class="publication-title">{{ pub.title }}</h3>
+  <h3 class="publication-title">{% if include.number %}<span class="publication-number">[{{ include.number }}]</span> {% endif %}{{ pub.title }}</h3>
   <p class="publication-authors">{{ author_text | escape | replace: 'Cong Wang', '<strong>Cong Wang</strong>' }}</p>
   <p class="publication-venue"><i>{{ pub.venue | remove: ' 2027' }}</i>, {% if pub.display_date %}{{ pub.display_date }}{% else %}{{ year }}{% endif %}.</p>
   {% if pub.award %}<p class="publication-award"><strong>{{ pub.award }}</strong></p>{% endif %}
