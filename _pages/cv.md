@@ -17,12 +17,12 @@ Research Interests
 Education
 =========
 
-* **Ph.D. Candidate**, The Hong Kong University of Science and Technology (Guangzhou), Sept. 2023 - Present
+* **Ph.D. Candidate**, [The Hong Kong University of Science and Technology (Guangzhou)](https://www.hkust-gz.edu.cn/en/), Sept. 2023 - Present
   * Microelectronic Thrust
   * Advisors: [Prof. Shanshi Huang](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/HUANG-Shanshi/shanshihuang) and [Prof. Wei Zhang](https://ece.hkust.edu.hk/eeweiz) (IEEE Fellow)
-* **M.Eng.**, Southern University of Science and Technology, Sept. 2021 - Jul. 2023
+* **M.Eng.**, [Southern University of Science and Technology](https://www.sustech.edu.cn/en/home/), Sept. 2021 - Jul. 2023
   * School of Microelectronics; Advisor: [Prof. Quan Chen](https://sustech.edu.cn/en/faculties/chenquan.html)
-* **B.Eng.**, Zhengzhou University, Sept. 2017 - Jul. 2021
+* **B.Eng.**, [Zhengzhou University](https://english.zzu.edu.cn/index.html), Sept. 2017 - Jul. 2021
   * School of Information Engineering
 
 Publications
