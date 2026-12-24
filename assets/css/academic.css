@@ -2,7 +2,7 @@
  * Independently implemented for this Jekyll site; existing content routes retained. */
 :root { color-scheme: light; --ink:#515151; --muted:#707373; --link:#2b6297; --line:#e9eaeb; }
 * { box-sizing:border-box; }
-body { margin:0; background:#fff; color:var(--ink); font:16px/1.5 "Trebuchet MS","Lucida Grande",Optima,"Helvetica Neue",Arial,sans-serif; }
+body { margin:0; background:#fff; color:var(--ink); font:16px/1.5 Arial, Helvetica, sans-serif; }
 a { color:var(--link); text-decoration:none; }
 a:hover { text-decoration:underline; }
 a:focus-visible, button:focus-visible { outline:2px solid var(--link); outline-offset:4px; }

@@ -11,7 +11,7 @@ I am a Ph.D. candidate in the Microelectronic Thrust at [The Hong Kong Universit
 
 My research lies at the intersection of **electronic design automation (EDA)**, **machine-learning accelerators**, and **domain-specific architecture**. I develop simulation methods, design-space exploration tools, and heterogeneous compute-in-memory (CIM) architectures for efficient AI systems.
 
-[Download my CV (PDF)](/files/Cong_Wang_CV.pdf){: .btn .btn--primary } &nbsp; [View all publications](/publications/){: .btn }
+[Download my CV (PDF)](/files/Cong_Wang_CV.pdf?v=arial){: .btn .btn--primary } &nbsp; [View all publications](/publications/){: .btn }
 
 ## Education
 
